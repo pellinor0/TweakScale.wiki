@@ -1,0 +1,62 @@
+*** NOTHING I DO HERE IS PROOVED YET I JUST LOOKED AT THE CONFIGS OF SOME MODS AND USED MY MIND *** 
+
+Instead of using
+
+#+BEGIN_EXAMPLE
+type = free
+#+END_EXAMPLE
+
+you can define the sizes that are Scale able
+
+#+BEGIN_EXAMPLE
+  freeScale = 
+  defaultScale = 
+  scaleFactors = //if you have more then one at these you put it like this: 0.625, 1.25, 2.5, 3.75, 5.0, 6.25, 7.5
+  scaleNames =   //if you have more then one at these you put it like this: 62.5cm, 1.25m, 2.5m, 3.75m, 5m, 6.25m, 7.5m
+#+END_EXAMPLE
+
+so now what can you add behind those?
+
+freeScale = //Same as type = free
+#+BEGIN_QUOTE
+True
+False
+#+BEGIN_QUOTE
+
+defaultScale = //set the Scale when you pick up the part to place it
+#+BEGIN_QUOTE  //this has to be one of the scales included in scaleFactors
+0.625
+1.25
+2.5
+3.75
+5.0
+6.25
+7.5          // I think its possible to set this up to 20 NOT PROOVED
+#+BEGIN_QUOTE
+
+scaleFactors = //sets the Scales able to pick
+#+BEGIN_QUOTE
+0.625
+1.25
+2.5
+3.75
+5.0
+6.25
+7.5          // I think its possible to set this up to 20 NOT PROOVED
+#+BEGIN_QUOTE
+
+scaleFactors = //this is the display name of scales that are able!
+#+BEGIN_QUOTE  //this has to be as much as the possible scales
+62.5cm
+1.25m
+2.5m
+3.75m
+5m
+6.25m
+7.5m
+#+BEGIN_QUOTE
+
+EXAMPLES CAN BE FOUND 
+HERE:
+1. https://github.com/pellinor0/TweakScale/blob/master/GameData/TweakScale/Examples.cfg 
+2. https://github.com/pellinor0/TweakScale/blob/master/GameData/TweakScale/DefaultScales.cfg
