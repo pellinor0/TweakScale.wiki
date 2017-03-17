@@ -7,9 +7,10 @@ What you need:
 
 Now Just a Little Module to your Part // Has to be Done for each single part ill show how to do this for a lot of parts in one Config 
 
-`
+#+BEGIN_EXAMPLE
 MODULE[TweakScale]  
 {
     name = TweakScale  
     type = free  
-}`
+}
+#+END_EXAMPLE
