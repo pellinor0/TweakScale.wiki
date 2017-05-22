@@ -1,4 +1,4 @@
-*** NOTHING I DO HERE IS PROOVED YET I JUST LOOKED AT THE CONFIGS OF SOME MODS AND USED MY MIND *** 
+*** NOTHING I DO HERE IS PROVED YET I JUST LOOKED AT THE CONFIGS OF SOME MODS AND USED MY MIND *** 
 
 Instead of using
 
@@ -33,7 +33,7 @@ defaultScale = //set the Scale when you pick up the part to place it
 3.75
 5.0
 6.25
-7.5          // I think its possible to set this up to 20 NOT PROOVED
+7.5          // I think its possible to set this up to 20 NOT PROVED
 #+END_QUOTE
 #+BEGIN_QUOTE
 scaleFactors = //sets the Scales able to pick
@@ -43,7 +43,7 @@ scaleFactors = //sets the Scales able to pick
 3.75
 5.0
 6.25
-7.5          // I think its possible to set this up to 20 NOT PROOVED
+7.5          // I think its possible to set this up to 20 NOT PROVED
 #+END_QUOTE
 #+BEGIN_QUOTE
 scaleFactors = //this is the display name of scales that are able!
